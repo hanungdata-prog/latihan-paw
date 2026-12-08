@@ -1,0 +1,35 @@
+.utama { max-width: 760px; margin: 0 auto; padding: 24px; }
+.form {
+  display: grid;
+  gap: 10px;
+  background: #fff;
+  padding: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+.form label { display: grid; gap: 4px; font-size: 14px; }
+.form input, .form select, .form textarea {
+  padding: 8px;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+  font: inherit;
+}
+.form button {
+  width: fit-content;
+  padding: 8px 16px;
+  background: #1d4ed8;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.daftar { list-style: none; padding: 0; display: grid; gap: 8px; }
+.daftar li {
+  background: #fff;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+.daftar button { margin-left: 8px; cursor: pointer; }
+.galat { color: #b91c1c; }
+.pesan { color: #047857; }
