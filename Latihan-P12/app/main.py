@@ -39,11 +39,15 @@ def beranda():
 
 
 @app.get("/matkul", response_model=list[MatkulOut])
-def daftar_matkul(sks: int | None = None, db: Session = Depends(get_db)):
+def daftar_matkul(
+    sks: int | None = None,
+    batas: int = 12,
+    db: Session = Depends(get_db),
+):
     query = select(Matkul)
     if sks is not None:
         query = query.where(Matkul.sks == sks)
-    return db.scalars(query.order_by(Matkul.nama)).all()
+    return db.scalars(query.order_by(Matkul.nama).limit(batas)).all()
 
 
 @app.get("/matkul/{kode}", response_model=MatkulOut)
