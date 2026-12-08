@@ -1,0 +1,11 @@
+.utama { max-width: 720px; margin: 0 auto; padding: 24px; }
+.form, .hasil { display: grid; gap: 10px; background: #fff; padding: 16px; border: 1px solid #d1d5db; border-radius: 8px; }
+.form label, .hasil label { display: grid; gap: 4px; }
+.form textarea, .hasil textarea, .hasil select { padding: 8px; border: 1px solid #9ca3af; border-radius: 4px; font: inherit; }
+.aksi { display: flex; gap: 8px; }
+.aksi button { padding: 8px 16px; border: 0; border-radius: 4px; cursor: pointer; }
+.aksi button:first-child { background: #1d4ed8; color: white; }
+.aksi button:disabled { opacity: 0.5; cursor: not-allowed; }
+.status { color: #4b5563; font-size: 14px; }
+.galat { color: #b91c1c; }
+.hasil { margin-top: 16px; }
